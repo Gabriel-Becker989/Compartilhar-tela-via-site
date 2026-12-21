@@ -6,7 +6,7 @@ App Electron para compartilhar tela inteira ou uma janela com o áudio daquele p
 
 ## Antes de qualquer tarefa
 
-1. Leia `HANDOFF.md` e `RELATORIO_CONTINUIDADE_PROJETO.md`. Eles são a fonte do estado atual.
+1. Leia `docs/HANDOFF.md` e `docs/RELATORIO_CONTINUIDADE_PROJETO.md`. Eles são a fonte do estado atual.
 2. Confira: branch (`versao-electron`), HEAD, `git status`, `git diff --check` e os hashes SHA-256 listados no relatório (fontes WASAPI e binários).
 3. Se algo não bater com o handoff, pare e relate antes de agir.
 
@@ -41,7 +41,7 @@ App Electron para compartilhar tela inteira ou uma janela com o áudio daquele p
 
 ## Pendências conhecidas
 
-- Feito (ver `HANDOFF.md`): Etapa 3C (3B promovido com backup), presets de vídeo medidos (`scripts/test-presets.js`), fluxo de build corrigido e instalador validado (`asarUnpack`, sem `.env`), correções de atraso do áudio e de sincronia validadas em live.
+- Feito (ver `docs/HANDOFF.md`): Etapa 3C (3B promovido com backup), presets de vídeo medidos (`scripts/test-presets.js`), fluxo de build corrigido e instalador validado (`asarUnpack`, sem `.env`), correções de atraso do áudio e de sincronia validadas em live.
 - Validar a opção experimental H.264 High (`localStorage['collab.h264High']`) numa live com o proprietário transmitindo.
 - Republicar o site na Vercel para os espectadores pelo navegador usarem o `livekit-client@2.24.1` fixado.
 - Não há executor de testes automatizado ainda. Adicionar Playwright ou qualquer dependência ao `package.json` precisa de aprovação.
@@ -51,5 +51,5 @@ App Electron para compartilhar tela inteira ou uma janela com o áudio daquele p
 O proprietário usa o chat do Claude como arquiteto/revisor e o Claude Code como construtor/testador.
 
 - Para etapas arriscadas, apresente o plano antes de executar e espere o ok.
-- Ao terminar cada etapa, atualize `HANDOFF.md` (estado, hashes, o que foi testado, próximos passos) para que o chat de arquitetura possa revisar.
+- Ao terminar cada etapa, atualize `docs/HANDOFF.md` (estado, hashes, o que foi testado, próximos passos) para que o chat de arquitetura possa revisar.
 - Escreva em português.

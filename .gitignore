@@ -1,5 +1,25 @@
+# Dependências
 node_modules/
+
+# Builds, instaladores e addon nativo compilado
 dist/
 dist*/
 build/
+
+# Variáveis de ambiente e segredos (use os arquivos .env.example como modelo)
 .env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Vercel
+.vercel/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
