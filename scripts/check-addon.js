@@ -10,7 +10,7 @@ const addon = path.join(__dirname, '..', 'build', 'Release', 'wasi_audio.node');
 
 if (!fs.existsSync(addon) || !fs.statSync(addon).isFile()) {
   console.error(`[check-addon] Addon ausente: ${addon}`);
-  console.error('[check-addon] Compile com npm run build:native:electron:isolated e promova com backup (ver HANDOFF.md).');
+  console.error('[check-addon] Compile com npm run build:native:electron:isolated e promova com backup (ver docs/HANDOFF.md).');
   process.exit(1);
 }
 
