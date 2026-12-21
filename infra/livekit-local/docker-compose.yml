@@ -10,8 +10,8 @@ services:
       - "7881:7881"   # WebRTC/ICE (UDP)
       - "7882:7882"   # TURN (TCP)
     environment:
-      - LIVEKIT_API_KEY=devkey
-      - LIVEKIT_API_SECRET=supersecretdevkey123
+      # Chave e segredo vêm do arquivo .env (veja .env.example)
+      - "LIVEKIT_KEYS=${LIVEKIT_DEV_API_KEY:?defina no .env}: ${LIVEKIT_DEV_API_SECRET:?defina no .env}"
       - LIVEKIT_WS_URL=ws://localhost:7880
       - LIVEKIT_TURN_ENABLED=true
       - LIVEKIT_TURN_EXTERNAL_IP=auto
@@ -34,7 +34,7 @@ services:
       -n
       --lt-cred-mech
       --realm=screen-share.local
-      --user=turnuser:turnpass
+      --user=${TURN_USER:?defina no .env}:${TURN_PASSWORD:?defina no .env}
       --external-ip=auto
       --listening-port=3478
       --tls-listening-port=5349

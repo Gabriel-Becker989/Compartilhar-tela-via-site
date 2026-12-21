@@ -13,13 +13,9 @@ turn:
   domain: screen-share.local
   tls_port: 5349
   port: 3478
-  users:
-    - username: "turnuser"
-      password: "turnpass"
-      ttl: 86400
+  # Usuário e senha do TURN ficam no .env (TURN_USER / TURN_PASSWORD), usados pelo coturn.
 
-keys:
-  devkey: "supersecretdevkey123"
+# Chaves da API: definidas pela variável LIVEKIT_KEYS no docker-compose.yml (a partir do .env).
 
 room:
   max_participants: 50
